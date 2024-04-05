@@ -75,8 +75,6 @@ python3 -m pip install nox
 nox --session install_bundled_libs
 ```
 
-To build without translations, set the [`DISABLE_TRANSLATIONS` environment variable to `true`](https://github.com/microsoft/vscode-python/blob/b8734a9fded8f2659d9bb17e5763ffa7b0370cfc/build/webpack/common.js#L57).
-
 If you see warnings that `The engine "vscode" appears to be invalid.`, you can ignore these. If `python3` is not available for some reason, you can use `python` instead.
 
 ## Incremental Build
