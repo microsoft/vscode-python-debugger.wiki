@@ -12,4 +12,4 @@ If a wiki page cannot be reached via links from this page then it should be cons
 
 ## Contributing
 
-Pages in this section of the sidebar pertain to someone contributing to the extension, both internal and external to the team. If you want to create a [pull request](https://github.com/microsoft/vscode-python-/pulls) for the extension, read the pages and particularly these [guidelines](https://github.com/microsoft/vscode-python-debugger/wiki/Submitting-a-pull-request#creating-a-pull-requestg).
+Pages in this section of the sidebar pertain to someone contributing to the extension, both internal and external to the team. If you want to create a [pull request](https://github.com/microsoft/vscode-python-debugger/pulls) for the extension, read the pages and particularly these [guidelines](https://github.com/microsoft/vscode-python-debugger/wiki/Submitting-a-pull-request#creating-a-pull-request).
