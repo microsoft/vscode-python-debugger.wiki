@@ -23,3 +23,4 @@ No config debugging allows you to leverage debugging features without the need f
 
 
 - If you see a string of output including `Error: either --listen or --connect is required` in your logs, you might already have `debugpy` installed which conflicts with this new debugging experience. Uninstall `debugpy` from the selected environment by calling `python -m pip uninstall debugpy`. The VS Code debugging experience will still work as `debugpy` is bundled with the Python Debugger extension. 
+<img width="763" alt="Screenshot 2025-01-27 at 11 31 08 AM" src="https://github.com/user-attachments/assets/277ba496-86a7-41aa-9b62-bc0a645c7793" />
