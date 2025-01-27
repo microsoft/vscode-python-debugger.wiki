@@ -1,9 +1,8 @@
 ## No-Config Debugging 
 
-![no-config-debug](https://github.com/user-attachments/assets/0a967664-81ae-47b3-bac3-67fde1bd6e3c)
-
-
 No config debugging allows you to leverage debugging features without the need for configurations in a `launch.json`. To use, open a terminal and type `debugpy <script.py or module>`. This command will invoke a debug session, and any breakpoints set in your script or module will hit. 
+
+![no-config-debug](https://github.com/user-attachments/assets/0a967664-81ae-47b3-bac3-67fde1bd6e3c)
 
 > Note: The launched debug session is attached to the script or module run in the terminal, therefore cancelling the debug session will not exit the terminal script / module.  
 
