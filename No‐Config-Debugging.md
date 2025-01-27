@@ -13,7 +13,7 @@ No config debugging allows you to leverage debugging features without the need f
 
 - If you see the `error python3: command not found` you may not have a `python3` available on the `path` environment variable which is required for no-config debugging since the `debugpy` command ultimately runs `python3` in the background. Therefore, if you get this error you need to ensure that there is `python3` on `path`, which may require checking that the correct environment you want to use is selected or the desired virtual environment is activated in the given terminal before calling no-config debugging. 
 - If you see the error `command not found: debugpy` there are a few options:  
-    - Check to see if your terminal has the yellow warning label to signify the terminal is out of date, if so, reload or launch a new terminal instance.  <img width="200" alt="Screenshot 2025-01-27 at 11 13 23 AM" src="https://github.com/user-attachments/assets/4b41bb16-c392-4dd6-aa26-3538ca406fd7" />
+    - Check to see if your terminal has the yellow warning label to signify the terminal is out of date, if so, reload or launch a new terminal instance. <img width="200" alt="Screenshot 2025-01-27 at 11 13 23 AM" src="https://github.com/user-attachments/assets/4b41bb16-c392-4dd6-aa26-3538ca406fd7" />
 
     - Hover over the terminal instance to check that the Python Debugger extension has contributed to the terminal’s environment. If you don’t see it here, make sure your extensions are up to date and reload or try the tip below. <img width="802" alt="Screenshot 2025-01-27 at 11 13 43 AM" src="https://github.com/user-attachments/assets/2f110e07-b5e4-46a2-80c2-6e5cd2a3354e" />
 
